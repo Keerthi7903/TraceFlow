@@ -1,0 +1,14 @@
+# config.yaml — project defaults (CLI flags override these)
+data: data/test
+use_cuda: false
+lr: 0.005
+weight_decay: 5e-4
+epochs: 200
+hidden: 128
+hidden_units: 128
+hidden_units_noAgg: 64
+layers: 3
+heads: 2
+dropout: 0.6
+cheb_k: 3
+seed: 42

@@ -1,0 +1,225 @@
+(venv311) PS D:\TraceFlow> python main.py --data data/raw --benchmark
+Device: cpu
+Loading dataset from: data/raw
+Loaded separate classes CSV: elliptic_txs_classes.csv
+Nodes: 203768, Edges: 234353, Node-features: 166
+Label distribution: {-1: 157204, 0: 4545, 1: 42019}
+Running benchmark across models...
+------------------------------------------------------------    
+Training model: gcn
+Epoch    1 | train_loss=2.012465 train_acc=31.87% | val_loss=2.791038 val_acc=90.24%
+Epoch    2 | train_loss=2.683846 train_acc=85.06% | val_loss=1.691301 val_acc=90.21%
+Epoch    3 | train_loss=1.873819 train_acc=83.56% | val_loss=0.390094 val_acc=79.47%
+Epoch    4 | train_loss=0.888842 train_acc=71.22% | val_loss=0.582689 val_acc=50.12%
+Epoch    5 | train_loss=0.963964 train_acc=50.91% | val_loss=0.849706 val_acc=42.85%
+Epoch    6 | train_loss=1.136778 train_acc=44.72% | val_loss=0.722860 val_acc=45.48%
+Epoch    7 | train_loss=0.998780 train_acc=46.84% | val_loss=0.458414 val_acc=51.41%
+Epoch    8 | train_loss=0.707744 train_acc=53.61% | val_loss=0.286376 val_acc=62.21%
+Epoch    9 | train_loss=0.520808 train_acc=61.66% | val_loss=0.295539 val_acc=74.14%
+Epoch   10 | train_loss=0.476955 train_acc=71.06% | val_loss=0.380994 val_acc=82.50%
+Epoch   20 | train_loss=0.276027 train_acc=57.61% | val_loss=0.221342 val_acc=48.59%
+Epoch   40 | train_loss=0.204220 train_acc=57.06% | val_loss=0.215277 val_acc=49.47%
+Epoch   60 | train_loss=0.171689 train_acc=61.32% | val_loss=0.177339 val_acc=53.57%
+Epoch   80 | train_loss=0.148190 train_acc=63.00% | val_loss=0.157301 val_acc=55.88%
+Epoch  100 | train_loss=0.137351 train_acc=66.68% | val_loss=0.145074 val_acc=61.04%
+Epoch  120 | train_loss=0.130370 train_acc=68.35% | val_loss=0.138251 val_acc=64.27%
+Epoch  140 | train_loss=0.118664 train_acc=70.24% | val_loss=0.132154 val_acc=70.15%
+Epoch  160 | train_loss=0.110168 train_acc=72.52% | val_loss=0.130086 val_acc=71.53%
+Epoch  180 | train_loss=0.108470 train_acc=73.73% | val_loss=0.129269 val_acc=73.93%
+Epoch  200 | train_loss=0.099074 train_acc=74.91% | val_loss=0.131322 val_acc=76.26%
+Test accuracy: 76.42%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       0.99      0.74      0.85      8405
+
+   micro avg       0.99      0.74      0.85      8405
+   macro avg       0.99      0.74      0.85      8405
+weighted avg       0.99      0.74      0.85      8405
+
+------------------------------------------------------------
+Training model: gat
+Epoch    1 | train_loss=4.158900 train_acc=28.28% | val_loss=2.434122 val_acc=89.80%
+Epoch    2 | train_loss=2.999450 train_acc=31.12% | val_loss=1.632478 val_acc=89.91%
+Epoch    3 | train_loss=2.544345 train_acc=31.12% | val_loss=0.427706 val_acc=78.22%
+Epoch    4 | train_loss=1.863473 train_acc=29.07% | val_loss=0.498196 val_acc=49.92%
+Epoch    5 | train_loss=1.649063 train_acc=26.85% | val_loss=1.066584 val_acc=39.53%
+Epoch    6 | train_loss=1.512270 train_acc=25.15% | val_loss=1.277864 val_acc=37.36%
+Epoch    7 | train_loss=1.263719 train_acc=23.85% | val_loss=1.125579 val_acc=38.83%
+Epoch    8 | train_loss=1.154022 train_acc=24.53% | val_loss=0.834469 val_acc=41.37%
+Epoch    9 | train_loss=1.019085 train_acc=25.62% | val_loss=0.580050 val_acc=44.80%
+Epoch   10 | train_loss=0.969133 train_acc=27.07% | val_loss=0.417699 val_acc=48.77%
+Epoch   20 | train_loss=0.486836 train_acc=25.25% | val_loss=0.528812 val_acc=38.78%
+Epoch   40 | train_loss=0.314024 train_acc=24.37% | val_loss=0.194756 val_acc=35.41%
+Epoch   60 | train_loss=0.269077 train_acc=21.60% | val_loss=0.206193 val_acc=28.82%
+Epoch   80 | train_loss=0.254813 train_acc=21.68% | val_loss=0.199874 val_acc=28.77%
+Early stopping at epoch 91 (no improvement for 50 epochs)
+Test accuracy: 29.77%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       1.00      0.22      0.36      8405
+
+   micro avg       1.00      0.22      0.36      8405
+   macro avg       1.00      0.22      0.36      8405
+weighted avg       1.00      0.22      0.36      8405
+
+------------------------------------------------------------
+Training model: sage
+Epoch    1 | train_loss=0.697079 train_acc=49.53% | val_loss=0.229117 val_acc=34.35%
+Epoch    2 | train_loss=0.361952 train_acc=43.41% | val_loss=0.288698 val_acc=59.19%
+Epoch    3 | train_loss=0.359030 train_acc=64.26% | val_loss=0.215943 val_acc=44.82%
+Epoch    4 | train_loss=0.251301 train_acc=49.37% | val_loss=0.192132 val_acc=38.95%
+Epoch    5 | train_loss=0.240819 train_acc=41.48% | val_loss=0.181970 val_acc=40.09%
+Epoch    6 | train_loss=0.217678 train_acc=42.23% | val_loss=0.189618 val_acc=42.46%
+Epoch    7 | train_loss=0.193082 train_acc=46.05% | val_loss=0.203148 val_acc=44.46%
+Epoch    8 | train_loss=0.182255 train_acc=49.74% | val_loss=0.202758 val_acc=46.01%
+Epoch    9 | train_loss=0.176927 train_acc=51.82% | val_loss=0.185548 val_acc=47.67%
+Epoch   10 | train_loss=0.169571 train_acc=53.21% | val_loss=0.158473 val_acc=49.87%
+Epoch   20 | train_loss=0.120207 train_acc=67.61% | val_loss=0.108145 val_acc=67.87%
+Epoch   40 | train_loss=0.082191 train_acc=77.59% | val_loss=0.085223 val_acc=79.26%
+Epoch   60 | train_loss=0.062045 train_acc=81.52% | val_loss=0.073696 val_acc=84.42%
+Epoch   80 | train_loss=0.052349 train_acc=86.50% | val_loss=0.069301 val_acc=89.37%
+Epoch  100 | train_loss=0.043948 train_acc=88.26% | val_loss=0.067941 val_acc=91.55%
+Epoch  120 | train_loss=0.039202 train_acc=91.64% | val_loss=0.071496 val_acc=92.43%
+Early stopping at epoch 139 (no improvement for 50 epochs)
+Test accuracy: 93.70%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       0.99      0.94      0.96      8405
+
+   micro avg       0.99      0.94      0.96      8405
+   macro avg       0.99      0.94      0.96      8405
+weighted avg       0.99      0.94      0.96      8405
+
+------------------------------------------------------------
+Training model: cheb
+Epoch    1 | train_loss=13.769305 train_acc=32.59% | val_loss=5.753946 val_acc=88.60%
+Epoch    2 | train_loss=9.737570 train_acc=72.59% | val_loss=3.712307 val_acc=90.96%
+Epoch    3 | train_loss=7.262264 train_acc=73.78% | val_loss=2.343394 val_acc=82.52%
+Epoch    4 | train_loss=6.041500 train_acc=69.08% | val_loss=1.890546 val_acc=74.72%
+Epoch    5 | train_loss=4.727145 train_acc=66.18% | val_loss=1.515461 val_acc=75.08%
+Epoch    6 | train_loss=3.768949 train_acc=67.20% | val_loss=1.210879 val_acc=77.95%
+Epoch    7 | train_loss=2.941530 train_acc=69.11% | val_loss=0.906517 val_acc=80.84%
+Epoch    8 | train_loss=2.438226 train_acc=72.45% | val_loss=0.662038 val_acc=83.08%
+Epoch    9 | train_loss=2.035998 train_acc=74.65% | val_loss=0.502070 val_acc=84.17%
+Epoch   10 | train_loss=1.513510 train_acc=76.66% | val_loss=0.395565 val_acc=84.57%
+Epoch   20 | train_loss=0.492798 train_acc=70.32% | val_loss=0.216593 val_acc=74.12%
+Epoch   40 | train_loss=0.213387 train_acc=70.68% | val_loss=0.180475 val_acc=71.70%
+Epoch   60 | train_loss=0.157377 train_acc=72.27% | val_loss=0.161152 val_acc=69.60%
+Epoch   80 | train_loss=0.128339 train_acc=71.72% | val_loss=0.157393 val_acc=68.35%
+Epoch  100 | train_loss=0.110815 train_acc=73.85% | val_loss=0.149420 val_acc=70.12%
+Epoch  120 | train_loss=0.103422 train_acc=75.24% | val_loss=0.136713 val_acc=72.28%
+Epoch  140 | train_loss=0.093668 train_acc=76.12% | val_loss=0.128321 val_acc=74.03%
+Epoch  160 | train_loss=0.082830 train_acc=77.94% | val_loss=0.127016 val_acc=75.54%
+Epoch  180 | train_loss=0.079993 train_acc=77.65% | val_loss=0.120798 val_acc=76.27%
+Epoch  200 | train_loss=0.076695 train_acc=79.34% | val_loss=0.113543 val_acc=78.32%
+Test accuracy: 78.67%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       0.99      0.77      0.87      8405
+
+   micro avg       0.99      0.77      0.87      8405
+   macro avg       0.99      0.77      0.87      8405
+weighted avg       0.99      0.77      0.87      8405
+
+------------------------------------------------------------
+Training model: gatv2
+Epoch    1 | train_loss=1.984983 train_acc=51.36% | val_loss=1.760795 val_acc=28.31%
+Epoch    2 | train_loss=1.808364 train_acc=37.39% | val_loss=0.277971 val_acc=72.83%
+Epoch    3 | train_loss=1.033419 train_acc=69.21% | val_loss=0.649116 val_acc=86.96%
+Epoch    4 | train_loss=1.187477 train_acc=78.35% | val_loss=0.309854 val_acc=76.79%
+Epoch    5 | train_loss=0.814967 train_acc=72.91% | val_loss=0.417604 val_acc=58.15%
+Epoch    6 | train_loss=0.683829 train_acc=62.93% | val_loss=0.578841 val_acc=53.46%
+Epoch    7 | train_loss=0.730772 train_acc=57.66% | val_loss=0.447912 val_acc=55.81%
+Epoch    8 | train_loss=0.651653 train_acc=58.98% | val_loss=0.255541 val_acc=63.77%
+Epoch    9 | train_loss=0.488458 train_acc=65.32% | val_loss=0.241710 val_acc=78.60%
+Epoch   10 | train_loss=0.438210 train_acc=73.72% | val_loss=0.311687 val_acc=85.59%
+Epoch   20 | train_loss=0.247670 train_acc=62.71% | val_loss=0.161905 val_acc=65.13%
+Epoch   40 | train_loss=0.161352 train_acc=68.34% | val_loss=0.138253 val_acc=65.15%
+Epoch   60 | train_loss=0.135783 train_acc=68.74% | val_loss=0.123722 val_acc=68.69%
+Epoch   80 | train_loss=0.118555 train_acc=71.57% | val_loss=0.113568 val_acc=71.36%
+Epoch  100 | train_loss=0.106285 train_acc=73.89% | val_loss=0.101182 val_acc=74.61%
+Epoch  120 | train_loss=0.094866 train_acc=77.75% | val_loss=0.095040 val_acc=78.51%
+Epoch  140 | train_loss=0.086447 train_acc=79.38% | val_loss=0.090217 val_acc=79.81%
+Epoch  160 | train_loss=0.079005 train_acc=81.11% | val_loss=0.087685 val_acc=81.68%
+Epoch  180 | train_loss=0.076612 train_acc=82.22% | val_loss=0.086141 val_acc=82.66%
+Epoch  200 | train_loss=0.073498 train_acc=83.61% | val_loss=0.085548 val_acc=83.70%
+Test accuracy: 83.67%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       0.99      0.82      0.90      8405
+
+   micro avg       0.99      0.82      0.90      8405
+   macro avg       0.99      0.82      0.90      8405
+weighted avg       0.99      0.82      0.90      8405
+
+------------------------------------------------------------
+Training model: custom_gat
+Epoch    1 | train_loss=0.454544 train_acc=15.84% | val_loss=0.356715 val_acc=36.52%
+Epoch    2 | train_loss=0.387317 train_acc=21.96% | val_loss=0.357405 val_acc=26.91%
+Epoch    3 | train_loss=0.362274 train_acc=17.72% | val_loss=0.358193 val_acc=23.03%
+Epoch    4 | train_loss=0.361767 train_acc=15.81% | val_loss=0.358586 val_acc=21.06%
+Epoch    5 | train_loss=0.360367 train_acc=15.09% | val_loss=0.358908 val_acc=19.81%
+Epoch    6 | train_loss=0.359493 train_acc=14.60% | val_loss=0.359162 val_acc=19.35%
+Epoch    7 | train_loss=0.358704 train_acc=14.34% | val_loss=0.359364 val_acc=18.70%
+Epoch    8 | train_loss=0.357221 train_acc=13.92% | val_loss=0.359305 val_acc=18.36%
+Epoch    9 | train_loss=0.356043 train_acc=13.74% | val_loss=0.358216 val_acc=18.25%
+Epoch   10 | train_loss=0.351022 train_acc=13.76% | val_loss=0.348278 val_acc=17.99%
+Epoch   20 | train_loss=0.318869 train_acc=13.55% | val_loss=0.268673 val_acc=18.00%
+Epoch   40 | train_loss=0.292139 train_acc=13.90% | val_loss=0.222525 val_acc=18.93%
+Epoch   60 | train_loss=0.274153 train_acc=16.62% | val_loss=0.230869 val_acc=26.89%
+Early stopping at epoch 63 (no improvement for 50 epochs)
+Test accuracy: 29.03%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       1.00      0.21      0.35      8405
+
+   micro avg       1.00      0.21      0.35      8405
+   macro avg       1.00      0.21      0.35      8405
+weighted avg       1.00      0.21      0.35      8405
+
+------------------------------------------------------------
+Training model: transformer
+Epoch    1 | train_loss=1.235226 train_acc=66.94% | val_loss=2.963106 val_acc=10.07%
+Epoch    2 | train_loss=3.936259 train_acc=11.10% | val_loss=0.382100 val_acc=36.84%
+Epoch    3 | train_loss=1.047888 train_acc=29.87% | val_loss=0.398317 val_acc=74.73%
+Epoch    4 | train_loss=0.687313 train_acc=66.18% | val_loss=0.440056 val_acc=89.98%
+Epoch    5 | train_loss=0.626042 train_acc=82.32% | val_loss=0.404872 val_acc=90.01%
+Epoch    6 | train_loss=0.508049 train_acc=85.68% | val_loss=0.381046 val_acc=88.10%
+Epoch    7 | train_loss=0.458387 train_acc=84.32% | val_loss=0.364419 val_acc=84.59%
+Epoch    8 | train_loss=0.372867 train_acc=81.78% | val_loss=0.350560 val_acc=80.49%
+Epoch    9 | train_loss=0.343309 train_acc=77.91% | val_loss=0.337243 val_acc=73.20%
+Epoch   10 | train_loss=0.367765 train_acc=73.95% | val_loss=0.324365 val_acc=62.82%
+Epoch   20 | train_loss=0.246597 train_acc=48.48% | val_loss=0.201955 val_acc=40.03%
+Epoch   40 | train_loss=0.162196 train_acc=57.83% | val_loss=0.135062 val_acc=52.90%
+Epoch   60 | train_loss=0.126576 train_acc=66.67% | val_loss=0.112747 val_acc=65.00%
+Epoch   80 | train_loss=0.104853 train_acc=72.81% | val_loss=0.094383 val_acc=72.72%
+Epoch  100 | train_loss=0.090332 train_acc=75.75% | val_loss=0.084570 val_acc=76.13%
+Epoch  120 | train_loss=0.075955 train_acc=80.30% | val_loss=0.078536 val_acc=82.39%
+Epoch  140 | train_loss=0.070448 train_acc=82.99% | val_loss=0.074511 val_acc=85.86%
+Epoch  160 | train_loss=0.063159 train_acc=85.00% | val_loss=0.071784 val_acc=88.25%
+Epoch  180 | train_loss=0.058832 train_acc=86.45% | val_loss=0.071376 val_acc=88.27%
+Epoch  200 | train_loss=0.053888 train_acc=88.42% | val_loss=0.074047 val_acc=90.67%
+Test accuracy: 91.16%
+
+Illicit class report (sklearn):
+              precision    recall  f1-score   support
+
+     Illicit       0.99      0.91      0.95      8405
+
+   micro avg       0.99      0.91      0.95      8405
+   macro avg       0.99      0.91      0.95      8405
+weighted avg       0.99      0.91      0.95      8405
+
+Benchmark results saved to: data/raw\metrics_benchmark.csv
